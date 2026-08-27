@@ -1,0 +1,24 @@
+# Datos (pesados y/o regenerables: no van a git)
+data/raw/
+data/processed/
+
+# Artefactos generados
+models/
+results/
+
+# Caché de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Entornos virtuales (por si acaso)
+.venv/
+venv/
+env/
+
+# Sistema / editor
+.DS_Store
+.vscode/

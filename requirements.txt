@@ -1,0 +1,9 @@
+# Dependencias del proyecto CIFAR-10 + LBP
+# pip freeze > requirements.txt   (incluye más paquetes, pero exacto)
+
+numpy>=1.26
+scikit-image>=0.22     # LBP y rgb2gray (import skimage)
+scikit-learn>=1.3      # clasificadores KNN/RandomForest/SVM (import sklearn)
+matplotlib>=3.8        # visualización
+tqdm>=4.66             # barra de progreso
+ipykernel>=6.29        # ejecutar los notebooks (Jupyter/VSCode)
